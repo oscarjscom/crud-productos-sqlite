@@ -2,6 +2,16 @@
 
 App para **Android** (emulador o celular) que registra, lista, edita y elimina productos guardados en el propio dispositivo con **SQLite**. No usa APIs ni necesita internet.
 
+## Capturas
+
+| Lista de productos | Nuevo producto | Validación | Formulario lleno |
+|:---:|:---:|:---:|:---:|
+| <img src="capturas/01_lista.png" width="200" alt="Lista de productos"> | <img src="capturas/02_nuevo.png" width="200" alt="Formulario para un producto nuevo"> | <img src="capturas/03_validacion.png" width="200" alt="Mensajes de validación"> | <img src="capturas/04_formulario_lleno.png" width="200" alt="Formulario lleno"> |
+
+| Producto registrado | Editar | Eliminar | Buscar |
+|:---:|:---:|:---:|:---:|
+| <img src="capturas/05_creado.png" width="200" alt="Producto registrado en la lista"> | <img src="capturas/06_editar.png" width="200" alt="Editar producto"> | <img src="capturas/07_eliminar.png" width="200" alt="Confirmación para eliminar"> | <img src="capturas/08_buscar.png" width="200" alt="Búsqueda por nombre"> |
+
 ## Diseño
 
 - Encabezado con imagen y esquinas redondeadas, con saludo e ícono de tienda.
